@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#551e24" />
+    <meta
+      name="description"
+      content="A romantic vintage Christmas greeting made for Chloe."
+    />
+    <title>A Christmas Gift for Chloe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Italiana&family=Sacramento&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="petal-field" aria-hidden="true"></div>
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">A little Christmas magic, just for you</p>
+          <h1 id="page-title">For <span>Chloe</span></h1>
+          <p class="intro">
+            Some wishes deserve a little envelope, a little music, and a lot of
+            heart.
+          </p>
+          <p class="hint">Tap the envelope to open your letter</p>
+        </div>
+
+        <div class="gift-stage">
+          <div class="sparkles" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+
+          <button
+            class="envelope"
+            id="envelope"
+            type="button"
+            aria-label="Open Christmas letter"
+            aria-expanded="false"
+          >
+            <span class="envelope-back"></span>
+            <span class="envelope-letter-preview">
+              <span class="preview-mark">Merry Christmas</span>
+            </span>
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+            <span class="wax-seal" aria-hidden="true">
+              <span>♡</span>
+            </span>
+            <span class="envelope-title">Merry Christmas</span>
+          </button>
+
+          <article class="letter" id="letter" aria-hidden="true">
+            <div class="letter-inner">
+              <span class="letter-ornament" aria-hidden="true">✦</span>
+              <p class="letter-date">Christmas, with love</p>
+              <p class="letter-message">
+                Hi Chloe! Merry Christmas! I just wanted to take a moment to
+                greet you and wish you a wonderful Christmas. I hope your day is
+                filled with happiness, laughter, and beautiful memories with
+                your loved ones. I also hope that all your wishes come true and
+                that life gives you more reasons to smile. Always take care of
+                yourself and never stop being the amazing person you are. I'm
+                glad I got to know you. Enjoy your Christmas, Chloe!
+              </p>
+              <p class="letter-signature">
+                With warmest wishes,<br />
+                From Bruce
+              </p>
+            </div>
+          </article>
+
+          <div class="bouquet" aria-label="A bouquet of red roses">
+            <div class="stem stem-one"></div>
+            <div class="stem stem-two"></div>
+            <div class="stem stem-three"></div>
+            <div class="rose rose-one"><i></i></div>
+            <div class="rose rose-two"><i></i></div>
+            <div class="rose rose-three"><i></i></div>
+            <div class="rose rose-four"><i></i></div>
+            <div class="rose rose-five"><i></i></div>
+            <div class="leaf leaf-one"></div>
+            <div class="leaf leaf-two"></div>
+            <div class="leaf leaf-three"></div>
+            <div class="wrap"></div>
+            <div class="ribbon"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="music-card" aria-label="Christmas music player">
+        <div class="player-topline">
+          <span>NOW PLAYING</span>
+          <span class="player-status" id="player-status"
+            >A Christmas dream</span
+          >
+        </div>
+        <div class="player-content">
+          <div class="vinyl-wrap">
+            <div class="vinyl" id="vinyl">
+              <div class="vinyl-label">
+                <span>CHRISTMAS</span>
+                <b>♡</b>
+                <span>FOR CHLOE</span>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <p class="track-kicker">A song for a beautiful soul</p>
+            <h2>Dito Sa'kin</h2>
+            <p class="track-note">Earl Agustin</p>
+            <div class="controls">
+              <button
+                class="control-button"
+                id="play-button"
+                type="button"
+                aria-label="Play music"
+              >
+                <span class="play-icon" aria-hidden="true"></span>
+              </button>
+              <button
+                class="control-button pause"
+                id="pause-button"
+                type="button"
+                aria-label="Pause music"
+              >
+                <span class="pause-icon" aria-hidden="true"></span>
+              </button>
+              <div class="equalizer" aria-hidden="true">
+                <i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="disco-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      </section>
+
+      <footer>
+        <span>✦</span>
+        <p>Made with a little Christmas wonder</p>
+        <span>✦</span>
+      </footer>
+    </main>
+
+    <audio id="christmas-song" preload="auto" autoplay loop>
+      <source src="./music/Dito Sa'kin.mp3" type="audio/mpeg" />
+    </audio>
+    <script src="./script.js"></script>
+  </body>
+</html>
