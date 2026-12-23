@@ -171,14 +171,14 @@ h1 span {
 }
 
 .envelope-back {
-  background: var(--burgundy);
+  background: #2f6b45;
   border: 1px solid rgba(216, 195, 165, 0.22);
 }
 
 .envelope-front {
   z-index: 3;
   clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%);
-  background: #68172d;
+  background: #3d8052;
 }
 
 .envelope-front::after {
@@ -193,7 +193,7 @@ h1 span {
   height: 63%;
   clip-path: polygon(0 0, 50% 94%, 100% 0);
   transform-origin: top;
-  background: #74182f;
+  background: #356f49;
   transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), z-index 0.1s 0.5s;
 }
 
