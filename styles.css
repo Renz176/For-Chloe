@@ -2,13 +2,17 @@
 
 :root {
   color-scheme: dark;
-  --maroon: #800020;
-  --burgundy: #5b1024;
+  --forest: #173c2d;
+  --forest-deep: #0d2a20;
+  --forest-mid: #2f5b45;
+  --forest-light: #587b65;
+  --sage: #829681;
   --sand: #d8c3a5;
-  --cream: #fffaf2;
-  --ink: #fff8ee;
-  --muted: rgba(255, 250, 242, 0.68);
+  --cream: #f8edd9;
+  --ink: #f8edd9;
+  --muted: rgba(248, 237, 217, 0.68);
   --line: rgba(216, 195, 165, 0.28);
+  --shadow: rgba(5, 24, 17, 0.42);
 }
 
 * {
@@ -26,7 +30,7 @@ body {
   margin: 0;
   overflow-x: hidden;
   color: var(--ink);
-  background: var(--maroon);
+  background: var(--forest);
   font-family: "DM Sans", Arial, sans-serif;
 }
 
@@ -153,7 +157,7 @@ h1 span {
   border-radius: 2px;
   background: transparent;
   cursor: pointer;
-  filter: drop-shadow(0 22px 26px rgba(45, 5, 15, 0.32));
+  filter: drop-shadow(0 22px 26px var(--shadow));
   transform: translateY(20px);
   transition: opacity 0.8s ease, transform 0.8s ease;
 }
@@ -171,14 +175,14 @@ h1 span {
 }
 
 .envelope-back {
-  background: #2f6b45;
+  background: var(--forest-mid);
   border: 1px solid rgba(216, 195, 165, 0.22);
 }
 
 .envelope-front {
   z-index: 3;
   clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%);
-  background: #3d8052;
+  background: var(--forest-light);
 }
 
 .envelope-front::after {
@@ -193,7 +197,7 @@ h1 span {
   height: 63%;
   clip-path: polygon(0 0, 50% 94%, 100% 0);
   transform-origin: top;
-  background: #356f49;
+  background: var(--forest-mid);
   transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), z-index 0.1s 0.5s;
 }
 
@@ -211,7 +215,7 @@ h1 span {
 }
 
 .preview-mark {
-  color: var(--burgundy);
+  color: var(--forest-deep);
   font-family: "Sacramento", cursive;
   font-size: 34px;
 }
@@ -241,7 +245,7 @@ h1 span {
   transform: translate(-50%, -50%);
   border: 1px solid rgba(216, 195, 165, 0.42);
   border-radius: 50%;
-  background: var(--burgundy);
+  background: var(--forest-deep);
   color: var(--sand);
   font-size: 26px;
   transition: opacity 0.35s ease, transform 0.35s ease;
@@ -283,7 +287,7 @@ h1 span {
   visibility: hidden;
   border: 1px solid rgba(216, 195, 165, 0.32);
   background: var(--cream);
-  box-shadow: 0 28px 70px rgba(45, 5, 15, 0.38);
+  box-shadow: 0 28px 70px var(--shadow);
   transform: translateY(40px) scale(0.94);
   transition: opacity 0.9s ease 0.35s, visibility 0s 1.2s,
     transform 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.35s;
@@ -306,19 +310,19 @@ h1 span {
   flex-direction: column;
   justify-content: center;
   padding: 40px 34px;
-  border: 1px solid rgba(91, 16, 36, 0.17);
+  border: 1px solid rgba(216, 195, 165, 0.34);
 }
 
 .letter-ornament {
   display: block;
   margin-bottom: 16px;
-  color: var(--maroon);
+  color: var(--forest);
   text-align: center;
 }
 
 .letter-date {
   margin: 0 0 24px;
-  color: var(--maroon);
+  color: var(--forest);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.2em;
@@ -328,7 +332,7 @@ h1 span {
 
 .letter-message {
   margin: 0;
-  color: #4f2933;
+  color: var(--forest-deep);
   font-family: "DM Sans", Arial, sans-serif;
   font-size: clamp(16px, 1.8vw, 19px);
   line-height: 1.7;
@@ -338,7 +342,7 @@ h1 span {
 
 .letter-signature {
   margin: 26px 0 0;
-  color: var(--maroon);
+  color: var(--forest);
   font-family: "Sacramento", cursive;
   font-size: 34px;
   line-height: 1.2;
@@ -353,7 +357,7 @@ h1 span {
   width: 430px;
   height: 555px;
   transform-origin: 50% 100%;
-  filter: drop-shadow(0 26px 34px rgba(31, 3, 10, 0.48));
+  filter: drop-shadow(0 26px 34px var(--shadow));
   animation: bouquet-reveal 1.2s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both,
     bouquet-sway 6s 1.5s ease-in-out infinite;
   pointer-events: none;
@@ -366,7 +370,7 @@ h1 span {
   width: 3px;
   height: 350px;
   transform-origin: bottom;
-  background: linear-gradient(90deg, #46513d, #89916c, #46513d);
+  background: linear-gradient(90deg, var(--forest-deep), var(--sage), var(--forest-deep));
   border-radius: 50%;
 }
 
@@ -407,16 +411,16 @@ h1 span {
   border: 1px solid rgba(216, 195, 165, 0.2);
   border-radius: 48% 52% 50% 50%;
   background:
-    radial-gradient(circle at 44% 45%, #d57379 0 6%, transparent 7%),
-    radial-gradient(circle at 48% 44%, #4a0918 0 17%, transparent 18%),
-    radial-gradient(circle at 50% 50%, #9e1c34 0 27%, transparent 28%),
-    radial-gradient(circle at 48% 47%, #c14959 0 41%, transparent 42%),
-    radial-gradient(circle at 55% 52%, #7b1028 0 58%, transparent 59%),
-    #68091f;
+    radial-gradient(circle at 44% 45%, var(--cream) 0 6%, transparent 7%),
+    radial-gradient(circle at 48% 44%, var(--forest-deep) 0 17%, transparent 18%),
+    radial-gradient(circle at 50% 50%, var(--forest-mid) 0 27%, transparent 28%),
+    radial-gradient(circle at 48% 47%, var(--sage) 0 41%, transparent 42%),
+    radial-gradient(circle at 55% 52%, var(--forest) 0 58%, transparent 59%),
+    var(--forest-deep);
   box-shadow:
-    inset 12px 12px 20px rgba(255, 119, 127, 0.12),
-    inset -14px -16px 24px rgba(38, 2, 10, 0.32),
-    0 16px 28px rgba(31, 3, 10, 0.42);
+    inset 12px 12px 20px rgba(248, 237, 217, 0.14),
+    inset -14px -16px 24px rgba(5, 24, 17, 0.34),
+    0 16px 28px var(--shadow);
 }
 
 .rose i {
@@ -483,15 +487,15 @@ h1 span {
 
 .cream-rose {
   background:
-    radial-gradient(circle at 44% 45%, #fff8e9 0 6%, transparent 7%),
-    radial-gradient(circle at 48% 44%, #d9bba3 0 17%, transparent 18%),
-    radial-gradient(circle at 50% 50%, #efdccc 0 28%, transparent 29%),
-    radial-gradient(circle at 48% 47%, #caa98f 0 42%, transparent 43%),
-    #e8d1bb;
+    radial-gradient(circle at 44% 45%, var(--cream) 0 6%, transparent 7%),
+    radial-gradient(circle at 48% 44%, var(--sand) 0 17%, transparent 18%),
+    radial-gradient(circle at 50% 50%, var(--cream) 0 28%, transparent 29%),
+    radial-gradient(circle at 48% 47%, var(--sand) 0 42%, transparent 43%),
+    var(--cream);
   box-shadow:
-    inset 10px 10px 18px rgba(255, 255, 255, 0.24),
-    inset -12px -14px 20px rgba(94, 56, 42, 0.18),
-    0 16px 28px rgba(31, 3, 10, 0.38);
+    inset 10px 10px 18px rgba(248, 237, 217, 0.24),
+    inset -12px -14px 20px rgba(13, 42, 32, 0.22),
+    0 16px 28px var(--shadow);
 }
 
 .cream-one {
@@ -512,7 +516,7 @@ h1 span {
   width: 92px;
   height: 44px;
   border-radius: 100% 0 100% 0;
-  background: linear-gradient(135deg, #87916d, #3e4d3a);
+  background: linear-gradient(135deg, var(--sage), var(--forest-deep));
   box-shadow: inset 0 0 0 1px rgba(216, 195, 165, 0.12);
 }
 
@@ -566,8 +570,8 @@ h1 span {
   width: 270px;
   height: 270px;
   clip-path: polygon(0 0, 100% 0, 72% 100%, 28% 100%);
-  background: linear-gradient(115deg, #e2cbb5, #b79c7d);
-  filter: drop-shadow(0 14px 16px rgba(31, 3, 10, 0.38));
+  background: linear-gradient(115deg, var(--cream), var(--sand));
+  filter: drop-shadow(0 14px 16px var(--shadow));
 }
 
 .ribbon {
@@ -578,7 +582,7 @@ h1 span {
   width: 110px;
   height: 30px;
   border-radius: 12px;
-  background: var(--burgundy);
+  background: var(--forest-deep);
 }
 
 @keyframes bouquet-reveal {
@@ -608,7 +612,7 @@ h1 span {
   border: 0;
   border-radius: 50%;
   background: transparent;
-  box-shadow: 0 14px 34px rgba(45, 5, 15, 0.42);
+  box-shadow: 0 14px 34px var(--shadow);
   animation: reveal-up 1s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
@@ -631,8 +635,8 @@ h1 span {
   height: 150px;
   border: 1px solid rgba(216, 195, 165, 0.22);
   border-radius: 50%;
-  background: var(--burgundy);
-  box-shadow: 0 15px 30px rgba(45, 5, 15, 0.38);
+  background: var(--forest-deep);
+  box-shadow: 0 15px 30px var(--shadow);
 }
 
 .vinyl {
@@ -642,9 +646,9 @@ h1 span {
   place-items: center;
   border-radius: 50%;
   background:
-    repeating-radial-gradient(circle, transparent 0 4px, rgba(255, 255, 255, 0.055) 5px 6px),
-    conic-gradient(from 20deg, #171516, #3d3432, #151414, #433b38, #171516);
-  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.08);
+    repeating-radial-gradient(circle, transparent 0 4px, rgba(248, 237, 217, 0.055) 5px 6px),
+    conic-gradient(from 20deg, var(--forest-deep), var(--forest-mid), var(--forest-deep), var(--forest-light), var(--forest-deep));
+  box-shadow: inset 0 0 20px rgba(248, 237, 217, 0.08);
 }
 
 .vinyl.playing {
@@ -660,7 +664,7 @@ h1 span {
   align-items: center;
   border: 2px solid var(--sand);
   border-radius: 50%;
-  background: var(--maroon);
+  background: var(--forest);
   color: var(--cream);
   font-size: 6px;
   letter-spacing: 0.08em;
@@ -704,7 +708,7 @@ footer span {
   width: 15px;
   height: 25px;
   border-radius: 90% 10% 80% 20%;
-  background: #ffffff;
+  background: var(--sand);
   opacity: 0.42;
   animation: fall linear forwards;
 }
